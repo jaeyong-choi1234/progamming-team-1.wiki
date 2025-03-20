@@ -1,1 +1,3 @@
-Welcome to the progamming-team-1 wiki!
+# 2025학년도 1학기 C프로그래밍 기초 1조
+**조장 : 김재훈**  
+**조원 : 최재용, 신현수, 백승재**

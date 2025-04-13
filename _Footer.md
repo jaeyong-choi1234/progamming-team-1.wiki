@@ -47,5 +47,25 @@ int main() {
     return 0;
 }
 
+2. #include <stdio.h>
+
+// 사용자 정의 함수: kg → kcal 계산
+int calculateKcal(int kg) {
+    int kcalPerKg = 7700;
+    return kg * kcalPerKg;
+}
+
+int main() {
+    int kg;
+
+    printf("얼마나 찌우고 싶은지 kg 단위로 입력하세요: ");
+    scanf("%d", &kg);
+
+    int totalKcal = calculateKcal(kg);
+
+    printf("%d kg를 찌우기 위해서는 총 %d kcal를 섭취해야 합니다.\n", kg, totalKcal);
+
+    return 0;
+}
 
 

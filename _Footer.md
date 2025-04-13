@@ -30,12 +30,14 @@
 
 // 환전 함수: 달러를 받아 원화로 환산
 int convertToKRW(int dollar)
+
 {
     int exchangeRate = 1426; // 1달러 = 1426원
     return dollar * exchangeRate;
 }
 
 int main() 
+
 {
     int dollar;
 
@@ -53,12 +55,14 @@ int main()
 
 // 사용자 정의 함수: kg → kcal 계산
 int calculateKcal(int kg) 
+
 {
     int kcalPerKg = 7700;
     return kg * kcalPerKg;
 }
 
 int main() 
+
 {
     int kg;
 

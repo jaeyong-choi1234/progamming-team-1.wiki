@@ -26,4 +26,26 @@
 
 ## 2. 사용자 정의 함수 10개
 
+1. #include <stdio.h>
+
+// 환전 함수: 달러를 받아 원화로 환산
+int convertToKRW(int dollar) {
+    int exchangeRate = 1426; // 1달러 = 1426원
+    return dollar * exchangeRate;
+}
+
+int main() {
+    int dollar;
+
+    printf("달러 금액을 입력하세요: ");
+    scanf("%d", &dollar);
+
+    int won = convertToKRW(dollar);
+
+    printf("%d 달러는 %d 원입니다.\n", dollar, won);
+
+    return 0;
+}
+
+
 

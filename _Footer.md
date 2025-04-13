@@ -210,7 +210,7 @@ void Fun(int n)
 #include <cmath>     
 #include <iomanip>   
 
-double monthly_savings_future_value(double monthly_saving, double annual_rate = 0.05, int years = 10) {
+double monthly_save(double monthly_saving, double annual_rate = 0.05, int years = 10) {
     double r = annual_rate / 12.0;
     int n = years * 12;
     double factor = (pow(1 + r, n) - 1) / r;

@@ -204,11 +204,11 @@ void Fun(int n)
    }
 }
 ```
-10.월만원 연복리5프로 10년납
+10.월n만원 연복리5프로 10년납
 ```cpp
 #include <iostream>
-#include <cmath>     // pow 함수
-#include <iomanip>   // setprecision
+#include <cmath>     
+#include <iomanip>   
 
 double monthly_savings_future_value(double monthly_saving, double annual_rate = 0.05, int years = 10) {
     double r = annual_rate / 12.0;

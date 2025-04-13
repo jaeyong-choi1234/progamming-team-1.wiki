@@ -125,4 +125,83 @@ double f_to_c(double f) {
 }
 
 ```
-7.고민중
+7.복리 계산기
+```c
+#include<stdio.h>
+
+void CompoundInterest();
+
+int main(void)
+{
+    CompoundInterest();
+
+    return 0;
+}
+
+void CompoundInterest()
+{
+    float days, money, rev;
+    printf("초기 금액 (원) : ");
+    scanf_s("%f", &money);
+    printf("기간 (일) : ");
+    scanf_s("%f", &days);
+    printf("수익률 (%%): ");
+    scanf_s("%f", &rev);
+
+    float sum = money, num, num1 = 0;
+
+    for (int i = 0; i < days; i++)
+    {
+        num = sum * (rev / 100);
+        sum += num;
+        num1 += (num / money) * 100;
+        printf("%d일 | 수익: %.f원 | 총 자산: %.f원 | 수익률 %.2f%%\n", i + 1, num, sum, num1);
+    }
+}
+```
+8.손실 계산기
+```c
+#include<stdio.h>
+
+void Loss();
+
+int main(void)
+{
+    Loss();
+
+    return 0;
+}
+
+void Loss()
+{
+    float money1, money2, num;
+    printf("초기 금액 (원) : ");
+    scanf_s("%f", &money1);
+    printf("손실 금액 (원) : ");
+    scanf_s("%f", &money2);
+    num = money1 - money2;
+    printf("앞으로 %.2f%%의 수익을 내야합니다.\n", (money2 / num) * 100);
+}
+```
+9.재밌는 C언어
+```c
+#include<stdio.h>
+
+void Fun(int n);
+
+int main(void)
+{
+   Fun(10);
+
+   return 0;
+}
+
+void Fun(int n)
+{
+   for (int i = 0; i < n; i++)
+   {
+      printf("C언어 공부는 정말 재밌어!!\n");
+   }
+}
+```
+10.

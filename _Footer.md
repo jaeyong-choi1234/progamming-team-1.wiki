@@ -114,5 +114,10 @@ double sqm_py(double sqm) {
     return sqm / 3.3;
 }
 
+6.화씨>>섭씨 변환
 
+```cpp
+double f_to_c(double f) {
+    return (f - 32) * 5.0 / 9.0;
+}
 

@@ -104,6 +104,15 @@ int main() {
     return 0;
 }
 
+5.제곱미터>평수 변환
+
+#include <iostream>
+#include <iomanip>
+
+
+double sqm_py(double sqm) {
+    return sqm / 3.3;
+}
 
 
 

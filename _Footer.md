@@ -106,14 +106,13 @@ int main() {
 
 5.제곱미터>평수 변환
 
+```cpp
 #include <iostream>
 #include <iomanip>
-
 
 double sqm_py(double sqm) {
     return sqm / 3.3;
 }
-
 
 
 

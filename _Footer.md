@@ -117,6 +117,9 @@ double sqm_py(double sqm) {
 6.화씨>>섭씨 변환
 
 ```cpp
+#include <iostream>
+#include <iomanip>
+
 double f_to_c(double f) {
     return (f - 32) * 5.0 / 9.0;
 }

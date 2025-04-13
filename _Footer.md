@@ -70,6 +70,57 @@ int main() {
     return 0;
 }
 
+3.
+#include <stdio.h>
+// 소비 계산
+int CalculatingCost(int cost, int amount) {
+    int total = 0;
+    total += cost*amount;
+    return total;
+}
+
+int main() {
+    int cost;
+    printf("물품의 가격: \n");
+    scanf("%d", &cost);
+
+    int amount;
+    printf("물품의 개수: \n");
+    scanf("%d", &amount);
+
+    int sum = CalculatingCost(cost, amount);
+    printf("소비한 돈의 총량: %d\n", sum);
+    return 0;
+}
+
+4.
+#include <stdio.h>
+// 할인 가격 계산
+int DiscountedCost(int cost, int amount, float rate) {
+    float discountedCost = cost * (1 - rate / 100.0);
+    int total = discountedCost * amount;
+    return total;
+}
+
+int main() {
+    int cost, amount;
+    float rate;
+
+    printf("물품의 가격: ");
+    scanf("%d", &cost);
+
+    printf("물품의 개수: ");
+    scanf("%d", &amount);
+
+    printf("할인율: ");
+    scanf("%f", &rate);
+
+    int finalCost = DiscountedCost(cost, amount, rate);
+    printf("할인된 총액: %d원\n", finalCost);
+
+    return 0;
+}
+
 
 
 
